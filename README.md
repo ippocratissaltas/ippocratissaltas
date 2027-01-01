@@ -41,7 +41,7 @@ Senior ML/Data Scientist & Team Lead. I build, validate, and deploy ML systems o
 
 | Project | What it does | Links |
 |---|---|---|
-| **RAG knowledge assistant** | Retrieval-augmented assistant for document search & summarisation with vector search and tool-use. Deployed internally to 20+ users. | [Code](https://github.com/ippocratissaltas/A-simple-chatbot-based-on-LLM-and-RAG-architecture-) |
+| **RAG knowledge assistant** | Retrieval-augmented assistant for document search & summarisation with vector search and tool-use. Deployed internally to 20+ users. | [Code](https://github.com/ippocratissaltas/RAG-knowledge-assistant) |
 | **arXiv research agent** | Tool-calling agent that searches and summarises arXiv papers on demand (Llama 3.3 70B). | [Code](https://github.com/ippocratissaltas/arxiv_agent) |
 
 ---
