@@ -1,8 +1,8 @@
 ## Ippocratis Saltas, PhD
 
-Senior ML Scientist & Team Lead. I build, validate, and deploy ML systems on complex, noisy, real-world data — from foundation models and probabilistic inference to LLM agents and AI compliance auditing. 40+ papers, 4,000+ citations, 20+ researchers supervised.
+Senior ML & Data Scientist & Team Lead. I build, validate, and deploy ML systems on complex, noisy, real-world data — from foundation models and probabilistic inference to LLM agents and AI compliance auditing. 40+ papers, 4,000+ citations, 20+ researchers/interns supervised.
 
-**What I do:** time-series forecasting, anomaly detection, uncertainty quantification, model validation, GenAI integration, and AI governance.
+**What I do:** Modelling, time-series/images/text, anomaly detection, data analysis, uncertainty quantification, model validation, GenAI integration, and AI governance.
 
 **Stack:** Python · PyTorch · TensorFlow · scikit-learn · Hugging Face · LangChain · CUDA/GPU/HPC · Docker · W&B · Git · CI/CD
 
