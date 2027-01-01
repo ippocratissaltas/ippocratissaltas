@@ -33,7 +33,7 @@ Senior ML Scientist & Team Lead. I build, validate, and deploy ML systems on com
 | **Anomaly detection in complex systems** | Deep CNN classifier for detecting anomaly patterns in 2D data. 95% precision, generalises to unseen data. | [Code](https://github.com/ippocratissaltas/Deep-classifier-for-chaos-and-order) · [Paper](https://arxiv.org/abs/2402.12359) |
 | **Weather forecasting (GNN + RNN)** | Graph neural network on weather station networks, >95% temperature forecasting accuracy. Minimal RNN variant compared on the same task. | [GNN](https://github.com/ippocratissaltas/Weather_GNN) · [RNN](https://github.com/ippocratissaltas/minRNNs-for-weather-prediction) |
 | **GAN for complex dynamical systems** | Generative model that learns and reconstructs phase spaces of complex dynamical systems. | [Code](https://github.com/ippocratissaltas/Generative-adversarial-network-for-complex-systems) |
-| **Bayesian inference toolkit (JOSS)** | Open-source, peer-reviewed parameter estimation from noisy tabular data with joint multi-source analysis. | [Code](https://github.com/ippocratissaltas/fgivenx) · [Paper](https://arxiv.org/abs/2201.07194) |
+| **Bayesian inference toolkit (JOSS)** | Open-source, peer-reviewed parameter estimation from noisy tabular data with joint multi-source analysis. | [Code]([https://github.com/ippocratissaltas/fgivenx](https://github.com/ippocratissaltas/MGMAMMPOST)) · [Paper](https://arxiv.org/abs/2201.07194) |
 
 ---
 
