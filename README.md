@@ -47,3 +47,5 @@ Senior ML & Data Scientist & Team Lead. I build, validate, and deploy ML systems
 ---
 
 📄 [LinkedIn](https://linkedin.com/in/ippocratis-saltas) · 🎓 [Google Scholar](https://scholar.google.com/citations?user=NFX_0eYAAAAJ) · 40+ papers · 4,000+ citations
+
+* Note: Repos migrated from a previous Github account.
