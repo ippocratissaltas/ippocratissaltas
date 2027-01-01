@@ -1,10 +1,10 @@
 ## Ippocratis Saltas, PhD
 
-Senior ML Scientist & Team Lead. I build, validate, and deploy ML systems on complex, noisy, real-world data — from foundation models and probabilistic inference to LLM agents and AI compliance auditing.
+Senior ML Scientist & Team Lead. I build, validate, and deploy ML systems on complex, noisy, real-world data — from foundation models and probabilistic inference to LLM agents and AI compliance auditing. 40+ papers, 4,000+ citations, 20+ researchers supervised.
 
 **What I do:** time-series forecasting, anomaly detection, uncertainty quantification, model validation, GenAI integration, and AI governance.
 
-**Stack:** Python · PyTorch · scikit-learn · Hugging Face · LangChain · CUDA/GPU · Git · CI/CD
+**Stack:** Python · PyTorch · TensorFlow · scikit-learn · Hugging Face · LangChain · CUDA/GPU/HPC · Docker · W&B · Git · CI/CD
 
 ---
 
@@ -12,23 +12,27 @@ Senior ML Scientist & Team Lead. I build, validate, and deploy ML systems on com
 
 | Project | What it does | Links |
 |---|---|---|
-| **LLM CV-screener audit** | Matched-twin fairness testing across gender, age, nationality. Found 4.9σ age bias that standard metrics missed. | [Code & Report](https://github.com/ippocratissaltas/AI-Act-Model-Evaluation/tree/main/CV-screener_auditing) |
-| **LLM agent validation (financial crime)** | Tested accuracy, forbidden actions, stability, prompt injection. Larger model still missed 79% of critical alerts. | [Code & Report](https://github.com/ippocratissaltas/AI-Act-Model-Evaluation/tree/main/agent_auditing) |
-| **RAG system validation** | Prompt injection attacks succeeded in 31% of runs. | [Code & Report](https://github.com/ippocratissaltas/AI-Act-Model-Evaluation/tree/main/RAG_auditing) |
-| **Risk register & oversight checklist** | Auto-generated from audit findings: rated risks, controls, owners. | [Code](https://github.com/ippocratissaltas/AI-Act-Model-Evaluation/tree/main/governance) |
+| **LLM CV-screener audit** | Matched-twin fairness testing across gender, age, nationality, plus accuracy and calibration. Found a 4.9σ age bias that the four-fifths rule missed. Reproducible notebook with auto-generated report. | [Code & Report](https://github.com/ippocratissaltas/AI-Act-Model-Evaluation/tree/main/CV-screener_auditing) |
+| **LLM agent validation (financial crime)** | Reusable framework testing accuracy, process compliance, forbidden actions, stability, and prompt injection. A larger model still missed 79% of alerts to escalate. | [Code & Report](https://github.com/ippocratissaltas/AI-Act-Model-Evaluation/tree/main/agent_auditing) |
+| **RAG system validation** | Search and model scored separately, unanswerable questions and prompt injection tested. A hidden instruction in a retrieved passage succeeded in 31% of attack runs. | [Code & Report](https://github.com/ippocratissaltas/AI-Act-Model-Evaluation/tree/main/RAG_auditing) |
+| **LLM alignment via LoRA fine-tuning** | Fine-tuning an open-weight model to refuse harmful prompts, with safety evaluation against EU AI Act Art. 9 and 15. Measures refusal rate, generalisation to unseen attacks, and side effects on normal performance. | [Code](https://github.com/ippocratissaltas/AI-Act-Model-Evaluation/tree/main/LoRA-alignment) |
+| **Threat-intelligence agent audit** | LangChain agent for security alert triage with MITRE ATT&CK mapping, tested under four attack types before deployment. Includes human-in-the-loop middleware for dangerous actions. | [Code](https://github.com/ippocratissaltas/AI-Act-Model-Evaluation/tree/main/agent-threat-audit) |
+| **Risk register & oversight checklist** | Auto-generated from audit findings: rated risks, controls, owners, and human-oversight checklist. | [Code](https://github.com/ippocratissaltas/AI-Act-Model-Evaluation/tree/main/governance) |
 
 ---
 
-### Machine learning & deep learning
+### Foundation models & deep learning
 
 | Project | What it does | Links |
 |---|---|---|
-| **Foundation model for noisy time series** | Pre-trained transformer (BERT-style). 15× faster convergence, 40% lower error. Zero-shot transfer across domains. | [Code](https://github.com/ippocratissaltas/GraviBERT) · [Paper](https://arxiv.org/abs/2512.21390) · [Hugging Face](https://huggingface.co/GraviBERTFlow/GraviBERTFlow) |
-| **Diffusion-based time-series denoiser** | Conditional UNet + DDIM. Per-sample uncertainty, robust to non-Gaussian noise, transferable without retraining. | [Code](https://github.com/ippocratissaltas/Deep-diffusion-time-series-reconstruction) |
-| **GPU-accelerated Bayesian inference** | CUDA pipeline for large-scale probabilistic estimation. 70% runtime reduction. 2,500+ downloads. | [Code](https://github.com/ippocratissaltas/EMRI_MC) · [Paper](https://arxiv.org/abs/2311.17174) |
-| **Anomaly detection** | Deep CNN for detecting anomaly patterns in complex systems. 95% precision. | [Code](https://github.com/ippocratissaltas/Deep-classifier-for-chaos-and-order) · [Paper](https://arxiv.org/abs/2402.12359) |
-| **Probabilistic DL for inverse problems** | Inferring hidden parameters from noisy data with calibrated Bayesian uncertainty. | [Code](https://github.com/ippocratissaltas/Deep-learning-inference-of-dense-EoS) · [Paper](https://arxiv.org/abs/2405.17908) |
-| **Weather forecasting (GNN + RNN)** | Graph neural network on station data. >95% temperature forecasting accuracy. | [GNN](https://github.com/ippocratissaltas/Weather_GNN) · [RNN](https://github.com/ippocratissaltas/minRNNs-for-weather-prediction) |
+| **GraviBERT — Foundation model for noisy time series** | Pre-trained transformer (BERT-style) for noisy time-series data. Fine-tuning converges up to 15× faster with up to 47% lower error than training from scratch. Strong domain transfer. Replaces week-long inference with under a minute. | [Code](https://github.com/ippocratissaltas/GraviBERT) · [Flow](https://github.com/ippocratissaltas/GraviBERT_Flow) · [Paper](https://arxiv.org/abs/2512.21390) · [HF](https://huggingface.co/GraviBERTFlow/GraviBERTFlow) |
+| **Diffusion-based time-series denoiser** | Conditional UNet + DDIM scheduler for denoising noisy time series. Per-sample uncertainty, robust to non-Gaussian artefacts, transferable across noise distributions without retraining. | [Code](https://github.com/ippocratissaltas/Deep-diffusion-time-series-reconstruction) |
+| **GPU-accelerated Bayesian inference (CUDA)** | Open-source pipeline for large-scale probabilistic parameter estimation and forecasting. 70% runtime reduction. 2,500+ downloads. | [Code](https://github.com/ippocratissaltas/EMRI_MC) · [Paper](https://arxiv.org/abs/2311.17174) · [Zenodo](https://zenodo.org/records/14039556) |
+| **Probabilistic DL for inverse problems** | Inferring hidden parameters from noisy tabular data with calibrated Bayesian uncertainty on every prediction. 4,000+ downloads. | [Code](https://github.com/ippocratissaltas/Deep-learning-inference-of-dense-EoS) · [Paper](https://arxiv.org/abs/2405.17908) · [Zenodo](https://zenodo.org/records/11216586) |
+| **Anomaly detection in complex systems** | Deep CNN classifier for detecting anomaly patterns in 2D data. 95% precision, generalises to unseen data. | [Code](https://github.com/ippocratissaltas/Deep-classifier-for-chaos-and-order) · [Paper](https://arxiv.org/abs/2402.12359) |
+| **Weather forecasting (GNN + RNN)** | Graph neural network on weather station networks, >95% temperature forecasting accuracy. Minimal RNN variant compared on the same task. | [GNN](https://github.com/ippocratissaltas/Weather_GNN) · [RNN](https://github.com/ippocratissaltas/minRNNs-for-weather-prediction) |
+| **GAN for complex dynamical systems** | Generative model that learns and reconstructs phase spaces of complex dynamical systems. | [Code](https://github.com/ippocratissaltas/Generative-adversarial-network-for-complex-systems) |
+| **Bayesian inference toolkit (JOSS)** | Open-source, peer-reviewed parameter estimation from noisy tabular data with joint multi-source analysis. | [Code](https://github.com/ippocratissaltas/fgivenx) · [Paper](https://arxiv.org/abs/2201.07194) |
 
 ---
 
@@ -36,9 +40,9 @@ Senior ML Scientist & Team Lead. I build, validate, and deploy ML systems on com
 
 | Project | What it does | Links |
 |---|---|---|
-| **RAG knowledge assistant** | Document search & summarisation with vector search and tool-use. Deployed to 20+ users. | [Code](https://github.com/ippocratissaltas/A-simple-chatbot-based-on-LLM-and-RAG-architecture-) |
-| **arXiv research agent** | Tool-calling agent that searches and summarises papers on demand (Llama 3.3 70B). | [Code](https://github.com/ippocratissaltas/arxiv_agent) |
+| **RAG knowledge assistant** | Retrieval-augmented assistant for document search & summarisation with vector search and tool-use. Deployed internally to 20+ users. | [Code](https://github.com/ippocratissaltas/A-simple-chatbot-based-on-LLM-and-RAG-architecture-) |
+| **arXiv research agent** | Tool-calling agent that searches and summarises arXiv papers on demand (Llama 3.3 70B). | [Code](https://github.com/ippocratissaltas/arxiv_agent) |
 
 ---
 
-📄 [LinkedIn](https://linkedin.com/in/ippocratis-saltas) · 🎓 [Google Scholar](https://scholar.google.com/citations?user=XXXXXXX) · 40+ papers · 4,000+ citations
+📄 [LinkedIn](https://linkedin.com/in/ippocratis-saltas) · 🎓 [Google Scholar](https://scholar.google.com/citations?user=NFX_0eYAAAAJ) · 40+ papers · 4,000+ citations
