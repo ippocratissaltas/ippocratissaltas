@@ -21,7 +21,7 @@ Senior ML & Data Scientist & Team Lead. I build, validate, and deploy ML systems
 
 ---
 
-### Foundation models & deep learning
+### Deep learning, foundation models
 
 | Project | What it does | Links |
 |---|---|---|
@@ -37,7 +37,7 @@ Senior ML & Data Scientist & Team Lead. I build, validate, and deploy ML systems
 
 ---
 
-### LLM / RAG agents
+### LLM/RAG agents
 
 | Project | What it does | Links |
 |---|---|---|
